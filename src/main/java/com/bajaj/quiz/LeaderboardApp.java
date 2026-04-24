@@ -13,7 +13,7 @@ import java.util.stream.Collectors;
 
 public class LeaderboardApp {
     private static final String BASE_URL = "https://devapigw.vidalhealthtpa.com/srm-quiz-task";
-    private static final String REG_NO = "2024CS101";
+    private static final String REG_NO = "RA2311033010009";
 
     public static void main(String[] args) {
         HttpClient client = HttpClient.newBuilder()

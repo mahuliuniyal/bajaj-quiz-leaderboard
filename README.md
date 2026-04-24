@@ -42,7 +42,7 @@ java -jar target/quiz-leaderboard-system-1.0-SNAPSHOT-jar-with-dependencies.jar
 ## Sample Output
 
 ```text
-Starting Quiz Leaderboard Polling for RegNo: 2024CS101
+Starting Quiz Leaderboard Polling for RegNo: RA2311033010009
 Executing poll index: 0
 Waiting 5 seconds before next poll...
 Executing poll index: 1
