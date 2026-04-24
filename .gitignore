@@ -1,0 +1,17 @@
+target/
+pom.xml.unresolved
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE generated
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
